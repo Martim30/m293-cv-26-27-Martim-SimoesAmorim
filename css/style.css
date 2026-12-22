@@ -1,31 +1,15 @@
-/* nova-cut-regular - latin */
-@font-face {
-    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-    font-family: 'Nova Cut';
-    font-style: normal;
-    font-weight: 400;
-    src: url('../fonts/nova-cut-v26-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-}
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
-:root {
-    --primary: #255560;
-    --background: #FDFDFF;
-    --link1: #007000;
-    --link2: #A02020;
-    --borders: rgba(230, 230, 250);
-}
-
 body {
-    font-family: "Nova Cut", sans-serif;
+    font-family: system-ui, sans-serif;
     font-size: 1.125rem;
-    line-height: inherit;
-    color: var(--primary);
-    background-color: var(--background);
+    line-height: 1.5;
+    color: darkslategray;
+    background-color: whitesmoke;
 }
 
 img {
@@ -34,43 +18,10 @@ img {
     height: auto;
 }
 
-h1 {
-    font-size: 3rem;
-}
-
-h2 {
-    font-size: 2rem;
-}
-
-p {
-    font-weight: bold;
-    text-align: left;
-    line-height: 1.5;
-}
-
 a {
-    color: var(--link1);
-}
-nav a {
-    text-decoration: none;
+    color: steelblue;
 }
 
 a:hover {
-    color: var(--link2);
-}
-
-.copyright {
-    text-transform: lowercase;
-}
-
-.image {
-    max-width: 400px;
-}
-
-header {
-    background-color: var(--borders);
-}
-
-footer {
-    background-color: var(--borders);
+    color: midnightblue;
 }
