@@ -4,12 +4,20 @@
     box-sizing: border-box;
 }
 
+:root {
+    --primary: #255560;
+    --background: #FDFDFF;
+    --link1: #007000;
+    --link2: #A02020;
+    --borders: #DFDFF0;
+}
+
 body {
     font-family: system-ui, sans-serif;
     font-size: 1.125rem;
     line-height: 1.5;
-    color: darkslategray;
-    background-color: whitesmoke;
+    color: var(--primary);
+    background-color: var(--background);
 }
 
 img {
@@ -19,9 +27,17 @@ img {
 }
 
 a {
-    color: steelblue;
+    color: var(--link1);
 }
 
 a:hover {
-    color: midnightblue;
+    color: var(--link2);
+}
+
+header {
+    background-color: var(--borders);
+}
+
+footer {
+    background-color: var(--borders);
 }
